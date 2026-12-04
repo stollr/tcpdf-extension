@@ -7,7 +7,7 @@ use Tcpdf\Extension\Attribute\BackgroundAttribute;
 /**
  * Tcpdf\Extension\Table\Cell
  *
- * @author naitsirch
+ * @author stollr
  */
 class Cell
 {
@@ -24,6 +24,7 @@ class Cell
     private $lineHeight;
     private $background;
     private $border = 0;
+    private $borderWidth = 0;
     private $align = 'L';
     private $verticalAlign = self::VERTICAL_ALIGN_TOP;
     private $fitCell = false;
